@@ -1,10 +1,9 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { Chart3DAllModule } from '@syncfusion/ej2-angular-charts';
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [RouterOutlet, Chart3DAllModule],
+  imports: [Chart3DAllModule],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css',
  })
